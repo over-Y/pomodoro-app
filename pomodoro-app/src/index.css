@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── CSS Variables for light/dark themes ── */
+:root {
+  --bg-start: #f5f5f7;
+  --bg-end: #e8e8ed;
+  --surface: rgba(255, 255, 255, 0.55);
+  --surface-hover: rgba(255, 255, 255, 0.72);
+  --border: rgba(255, 255, 255, 0.45);
+  --text-primary: #1d1d1f;
+  --text-secondary: #6e6e73;
+  --ring-track: rgba(0, 0, 0, 0.08);
+  --shadow: 0 20px 50px rgba(0, 0, 0, 0.08), 0 4px 14px rgba(0, 0, 0, 0.04);
+  --btn-work-bg: rgba(255, 69, 58, 0.12);
+  --btn-work-text: #ff453a;
+  --btn-hover: rgba(0, 0, 0, 0.06);
+  --divider: rgba(0, 0, 0, 0.08);
+}
+
+.dark {
+  --bg-start: #1c1c1e;
+  --bg-end: #2c2c2e;
+  --surface: rgba(44, 44, 46, 0.6);
+  --surface-hover: rgba(58, 58, 60, 0.72);
+  --border: rgba(255, 255, 255, 0.1);
+  --text-primary: #f5f5f7;
+  --text-secondary: #98989d;
+  --ring-track: rgba(255, 255, 255, 0.1);
+  --shadow: 0 20px 50px rgba(0, 0, 0, 0.3), 0 4px 14px rgba(0, 0, 0, 0.2);
+  --btn-work-bg: rgba(255, 69, 58, 0.2);
+  --btn-work-text: #ff6961;
+  --btn-hover: rgba(255, 255, 255, 0.08);
+  --divider: rgba(255, 255, 255, 0.08);
+}
+
+/* ── Global ── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display",
+    "Inter", "Segoe UI", "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background: transparent;
+  color: var(--text-primary);
+}
+
+/* ── Drag region ── */
+.drag-region {
+  -webkit-app-region: drag;
+}
+.no-drag {
+  -webkit-app-region: no-drag;
+}

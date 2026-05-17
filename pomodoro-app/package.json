@@ -1,0 +1,29 @@
+{
+  "name": "pomodoro-app",
+  "version": "1.0.0",
+  "description": "Apple-style desktop Pomodoro timer",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "concurrently --kill-others \"vite\" \"wait-on tcp:5173 && electron .\"",
+    "build": "vite build && electron-builder",
+    "vite": "vite"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "autoprefixer": "^10.5.0",
+    "concurrently": "^8.2.0",
+    "electron": "^28.0.0",
+    "electron-builder": "^24.0.0",
+    "postcss": "^8.5.14",
+    "tailwindcss": "^3.4.19",
+    "vite": "^5.0.0",
+    "wait-on": "^7.2.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}
